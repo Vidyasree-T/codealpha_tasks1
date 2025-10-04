@@ -1,0 +1,103 @@
+/* Body styling with subtle background */
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #1a1a1a; /* dark gray, subtle */
+}
+
+/* Calculator container */
+.calculator {
+  background: #222; /* keep it dark for contrast */
+  color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+  width: 320px;
+  padding: 20px;
+}
+
+/* Display section */
+.display {
+  text-align: right;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #111; /* darker display background */
+}
+
+.display .small {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.display .main {
+  font-size: 32px;
+  font-weight: bold;
+  color: #00ff99; /* neon green result */
+}
+
+/* Keys grid */
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #333; /* darker buttons */
+  color: #fff;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #555;
+  transform: translateY(-2px);
+}
+
+.btn-wide {
+  grid-column: span 2;
+}
+
+/* Operator buttons */
+.btn-op {
+  background: #ff9500;
+}
+
+.btn-op:hover {
+  background: #e08900;
+}
+
+/* Equals button */
+.btn-eq {
+  background: #34c759;
+}
+
+.btn-eq:hover {
+  background: #28a745;
+}
+
+/* AC button */
+.btn-ac {
+  background: #ff3b30;
+}
+
+.btn-ac:hover {
+  background: #cc2e24;
+}
+
+/* Keyboard hint text */
+.kbd-hint {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #aaa;
+  text-align: center;
+}
